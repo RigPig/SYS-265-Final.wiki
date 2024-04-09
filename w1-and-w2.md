@@ -20,7 +20,7 @@ Rclick this icon -> Open Network and Internet Settings -> Change Adapter Options
 
 OK and exit
 
-# Testing
+### Testing
 
 Try pinging gateway ```172.16.1.2```
 
@@ -29,3 +29,25 @@ and WAN ```google.com```
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/4345d334-103b-46b2-837c-6e56de67a0bc)
 
 ## Creating Local Admin
+
+Open File Explorer, go to Local Disk (C:) -> Windows -> System32 -> lusrmgr.exe
+
+Rclick users -> New User
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/a11d9d7b-3a46-4675-8fad-83fa4b086b60)
+
+```User name: user-loc```
+
+```Full name: user-loc```
+
+```Description: Local Domain Account```
+
+Set a secure password
+
+### Adding it to admins
+
+Users -> Rclick user-loc -> Properties
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/d320e2da-5327-4960-bdfa-d8167bd4a0df)
+
+Member tab -> Add
