@@ -7,3 +7,5 @@ DNS is set to the IP of dc1, our domain controller
 - installing the following features
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/90580134/0c664979-a8d7-4ce1-805f-b36df19ff1aa)
+
+- Adding normal user and domain admin
