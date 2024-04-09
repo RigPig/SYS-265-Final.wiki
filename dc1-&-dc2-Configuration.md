@@ -1,2 +1,2 @@
 # On Both:
-sdfsafsdf
+* start off with using `sconfig` 
