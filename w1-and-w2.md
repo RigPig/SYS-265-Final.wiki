@@ -2,7 +2,7 @@ w1 and w2 are Windows 11 workstations on the network
 
 ## Provisional Network Settings
 
-Rclick this icon -> Open Network and Internet Settings -> Change Adapter Options -> Rclick Ethernet0 -> Properties
+Rclick this icon -> Open Network and Internet Settings -> Change Adapter Options -> Rclick Ethernet0 -> Properties -> IPV4 -> Properties
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/e5ec3dde-cd05-4f6a-829e-1ddc025e52ec)
 
@@ -55,3 +55,18 @@ Member tab -> Add
 Enter $hostname\Administrators, click OK
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f44ef350-073b-461c-a71d-ee53fd3f7d22)
+
+## Joining to AD Domain
+
+You can do this once the AD Domain and DNS is set up on DC1.
+
+Change your DNS server to ```172.16.1.12```
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/2b6e95ec-4fa8-484b-8aaf-a92e794d50d6)
+
+Now go to Control Panel -> System & Security -> System 
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9e18ce6d-f93a-4deb-8e8a-9ef15163e95a)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/67706493-46ff-4e3c-ba8f-41c314f76155)
+
