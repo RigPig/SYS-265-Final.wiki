@@ -18,4 +18,14 @@ Rclick this icon -> Open Network and Internet Settings -> Change Adapter Options
 
 ```Preferred DNS Serer: 172.16.1.2```
 
+OK and exit
+
+# Testing
+
+Try pinging gateway ```172.16.1.2```
+
+and WAN ```google.com```
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/4345d334-103b-46b2-837c-6e56de67a0bc)
+
 ## Creating Local Admin
