@@ -52,6 +52,6 @@ Users -> Rclick user-loc -> Properties
 
 Member tab -> Add
 
-Enter W1\Administrators, click OK
+Enter $hostname\Administrators, click OK
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f44ef350-073b-461c-a71d-ee53fd3f7d22)
