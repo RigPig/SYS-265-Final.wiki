@@ -51,3 +51,7 @@ Users -> Rclick user-loc -> Properties
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/d320e2da-5327-4960-bdfa-d8167bd4a0df)
 
 Member tab -> Add
+
+Enter W1\Administrators, click OK
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f44ef350-073b-461c-a71d-ee53fd3f7d22)
