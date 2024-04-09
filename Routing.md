@@ -10,4 +10,6 @@ We have 13 devices in our environment. This page is to document the setup of rou
 ### mgmt01 setup
 ![image](https://github.com/RigPig/SYS-265-Final/assets/90580134/352e419c-28b9-41d3-bea4-06d720204f4a)
 - hostname mgmt01-final
+- joined to domain created in dc1
+
 
