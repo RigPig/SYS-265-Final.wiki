@@ -60,13 +60,24 @@ Enter $hostname\Administrators, click OK
 
 You can do this once the AD Domain and DNS is set up on DC1.
 
-Change your DNS server to ```172.16.1.12```
+Change your DNS server away from the gateway's provisionary DNS to ```172.16.1.12```
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/2b6e95ec-4fa8-484b-8aaf-a92e794d50d6)
 
-Now go to Control Panel -> System & Security -> System 
-
-![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9e18ce6d-f93a-4deb-8e8a-9ef15163e95a)
+Now go to Control Panel -> System & Security -> System, click the first "Change Settings" Link
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/67706493-46ff-4e3c-ba8f-41c314f76155)
 
+Click "Change"
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/db5c9404-a2b4-44db-ad47-93011725adf6)
+
+Change the name to ```w1-final``` or ```w2-final```
+
+Change the Domain to final.local
+
+Click OK, and you should be able to connect.
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9e18ce6d-f93a-4deb-8e8a-9ef15163e95a)
+
+Don't forget to restart!
