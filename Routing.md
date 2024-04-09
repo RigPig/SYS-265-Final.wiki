@@ -3,21 +3,3 @@
 
 We have 13 devices in our environment. This page is to document the setup of routing the devices. 
 
-| VM Name  | LAN | WAN | 
-| ------------- | ------------- | ------------ |
-| Content Cell  | Content Cell  | Content Cell |
-| ------------- | ------------- | ------------ |
-| Content Cell  | Content Cell  | Content Cell |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
-| ------------- | ------------- | 
