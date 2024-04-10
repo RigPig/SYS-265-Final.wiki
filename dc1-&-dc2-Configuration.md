@@ -16,3 +16,11 @@
     - `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
     - `Install-ADDSForest -DomainName final.local`
 **Don't forget to restart VM!!**
+
+# Redundant ADDS
+* On dc2 follow these commands:
+    - `powershell`
+    - `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+    - 'Install-ADDSDomainController -InstallDns -Credential (Get-Credential <DomainName\Administrator>) -DomainName <DomainName> -SafeModeAdministratorPassword (ConvertTo-SecureString -AsPlainText "<Administrator Password>" -Force)'
+    - The <DomainName> and Password should be replaced with your domain name and your password for the Administrator Account on dc2
+    - **Don't forget to restart VM!!**
