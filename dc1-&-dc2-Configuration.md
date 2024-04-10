@@ -15,4 +15,4 @@
     - `powershell`
     - `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
     - `Install-ADDSForest -DomainName final.local`
-    -**Don't forget to restart VM!!**
+**Don't forget to restart VM!!**
