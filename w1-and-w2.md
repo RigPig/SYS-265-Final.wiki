@@ -56,6 +56,16 @@ Enter $hostname\Administrators, click OK
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f44ef350-073b-461c-a71d-ee53fd3f7d22)
 
+### Enabling ICMP
+
+ICMP (for pinging) is disabled on Windows 11 by default. Go to control Panel->Network and Internet->Network and Sharing Center->Change Advanced Sharing Settings
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/86638562-0dc5-4a8e-91d5-e02bffc880cd)
+
+Turn on file and printer sharing, save changes. This enables ICMP.
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/7a1c0c8a-bbaa-4edd-8305-587b0971b7fb)
+
 ## Joining to AD Domain
 
 You can do this once the AD Domain and DNS is set up on DC1.
