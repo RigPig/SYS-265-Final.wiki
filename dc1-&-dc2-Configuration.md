@@ -18,7 +18,7 @@
     - **Don't forget to restart VM!!**
 
 # Redundant ADDS
-* On dc2 follow these commands:
+* On dc2-final follow these commands:
     - `powershell`
     - `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
     - `Install-ADDSDomainController -InstallDns -Credential (Get-Credential <DomainName\Administrator>) -DomainName <DomainName> -SafeModeAdministratorPassword (ConvertTo-SecureString -AsPlainText "<Administrator Password>" -Force)`
