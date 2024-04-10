@@ -1,7 +1,7 @@
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cf554534-7fff-0623-9a28-0289835a04ae"><div dir="ltr" style="margin-left:0pt;" align="left">
 Requirement | Description | Test
 -- | -- | --
-Num.1 | Redundant AD infrastructure using [DC1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-01-and-ADDS-Configuration) + [DC2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-02-and-ADDS-Configuration). One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | blank
+Num.1 | Redundant AD infrastructure using [DC1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-01-and-ADDS-Configuration) + [DC2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-02-and-ADDS-Configuration). One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1. | [blank](https://github.com/RigPig/SYS-265-Final/wiki/RMVT-Links#1)
 Num.5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations wks01 wks02 represent your Active Directory Infrastructure. Your domain should be your groupname.local (final.local). Join all Windows systems to the domain and at least one of your Linux systems. | blank
 Num.2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be-redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1. | blank
 Num.3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | blank
