@@ -44,3 +44,39 @@ set ```preserve_hostname: true```
 
 reboot for good measure
 
+## Creating Users
+
+make named sudoers "final" and "deployer"
+
+```sudo adduser final```
+
+```sudo adduser deployer```
+
+```usermod -aG sudo final```
+
+```usermod -aG sudo deployer```
+
+
+
+## Adding DNS Records for Ansible
+
+```nano /etc/hosts```
+
+add host IPs to the file for ansible
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/1f87ec0e-82f8-43a0-89bb-5694e69bb9e1)
+
+
+### Sudoers File
+
+```nano /etc/sudoers.d/sys265```
+
+Add this line
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/2db34fe7-3782-43f8-bee2-cd4cf3e5a47c)
+
+## Installing Ansible
+
+run ```sudo apt install ansible sshpass python3-paramiko```
+
+## SSH Key
