@@ -8,7 +8,7 @@ and configure:
 
 ```addresses: 172.16.1.15/24```
 
-```gateway4: 172.16.1.2```
+```gateway4: 172.16.1.12```
 
 ```
 nameservers:
@@ -41,3 +41,4 @@ set ```preserve_hostname: true```
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/04c28efe-48bc-401f-903f-514fb63f82b4)
 
 reboot for good measure
+
