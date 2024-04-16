@@ -1,1 +1,43 @@
-## Getting Online
+## Getting Connected
+
+```sudo nano /etc/netplan/00-installer-config.yaml```
+
+and configure:
+
+```dhcp4: false```
+
+```addresses: 172.16.1.15/24```
+
+```gateway4: 172.16.1.2```
+
+```
+nameservers:
+search: ['final.local']
+addresses: [10.0.5.2]
+```
+
+apply the settings with ```sudo netplan apply```
+
+now install network manager so we don't have to do this the clumsy way anymore:
+
+```sudo apt install network-manager --fix-missing```
+
+In the future, edit network settings with ```nmtui```
+
+### Setting hostname
+
+Run ```sudo hostnamectl set-hostname mgmt2-final```
+
+```sudo nano /etc/hosts```
+
+change "ubuntu" to "mgmt2-final"
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/6743fdfb-5f05-4d2a-b587-2f31742362d9)
+
+```sudo nano /etc/cloud/cloud.cfg```
+
+set ```preserve_hostname: true```
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/04c28efe-48bc-401f-903f-514fb63f82b4)
+
+reboot for good measure
