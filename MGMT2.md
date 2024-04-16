@@ -16,7 +16,7 @@ search: ['final.local']
 addresses: [10.0.5.2]
 ```
 
-![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/94b42227-4d4d-4144-a560-3d555f2baa5f)
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/3f3974ea-eca4-47f7-b321-fabd64e60bae)
 
 apply the settings with ```sudo netplan apply```
 
