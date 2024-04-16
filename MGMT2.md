@@ -1,0 +1,1 @@
+MGMT2 setup with Ansible doumentation
