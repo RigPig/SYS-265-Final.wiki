@@ -16,6 +16,8 @@ search: ['final.local']
 addresses: [10.0.5.2]
 ```
 
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/94b42227-4d4d-4144-a560-3d555f2baa5f)
+
 apply the settings with ```sudo netplan apply```
 
 now install network manager so we don't have to do this the clumsy way anymore:
