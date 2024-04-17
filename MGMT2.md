@@ -80,3 +80,8 @@ Add this line
 run ```sudo apt install ansible sshpass python3-paramiko```
 
 ## SSH Key
+
+Generate an ssh key pair (default location, no password)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/8b3ab0b4-d911-4e48-a67f-6bf51dd278c8)
+
