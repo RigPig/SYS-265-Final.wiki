@@ -1,0 +1,16 @@
+# Centos 7
+
+## Create deployer user
+
+```useradd deployer```
+
+```usermod -aG wheel deployer```
+
+### sudoers file
+
+```nano /etc/sudoers.d/sys265```
+
+add this line:
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/7edf3b3d-5df3-4220-81c3-2023feec4c00)
+
