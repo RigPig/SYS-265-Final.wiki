@@ -85,3 +85,8 @@ Generate an ssh key pair (default location, no password)
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/8b3ab0b4-d911-4e48-a67f-6bf51dd278c8)
 
+### Moving key
+
+use the command ```ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@($hostname)```
+
+^ This step should be repeated with the hostname of every ansible node
