@@ -27,3 +27,7 @@ add this line:
 ### sudoers file
 
 nano
+
+# Windows Server (GUI)
+
+# Windows Server (Core)
