@@ -39,3 +39,5 @@ Download the beta OpenSSH client using PowerShell
 Once downloaded, take the following steps to install it
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/00f357f1-25fc-4762-a946-cbed066f78d1)
+
+Open Port 22: ```New-NetFirewallFule -Name sshd -DisplayName 'OpenSSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22'''
