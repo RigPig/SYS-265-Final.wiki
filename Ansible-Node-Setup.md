@@ -38,6 +38,8 @@ Download the beta OpenSSH client using PowerShell
 
 ```Invoke-WebRequest -Uri "https://github.com/PowerShell/Win32-OpenSSH/releases/download/v9.5.0.0p1-Beta/OpenSSH-Win64.zip" -OutFile ".\Downloads\OpenSSH-Win64.zip"```
 
+Alternatively, download it using a web browser if you are on 
+
 Once downloaded, take the following steps from https://www.saotn.org/install-openssh-in-windows-server/ to install it
 
 ```Unblock-File .\Downloads\OpenSSH-Win64.zip```
@@ -60,3 +62,6 @@ Once downloaded, take the following steps from https://www.saotn.org/install-ope
 
 Open Port 22: ```New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22```
 
+Run this command from adamtheautomater.com/openssh-windows/ to set powershell as the default 
+
+```New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH``` -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force```
