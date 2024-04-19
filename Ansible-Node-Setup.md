@@ -26,11 +26,13 @@ add this line:
 
 ### sudoers file
 
-nano
+```nano /etc/sudoers.d/sys265```
 
-# Windows Server (GUI)
+add this line:
 
-# Windows Server (Core)
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/7edf3b3d-5df3-4220-81c3-2023feec4c00)
+
+# Windows Server
 
 Download the beta OpenSSH client using PowerShell
 
