@@ -69,3 +69,7 @@ Run this command from adamtheautomater.com/openssh-windows/ to set powershell as
 On Server Core, you must use the ```sconfig``` command to turn on Remote Desktop (more secure clients only)
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/76ea1fb2-0af5-4459-b6af-9aa15675b880)
+
+Try SSHing from MGMT2 via ```ssh($username)@final.local@($hostname)```
+
+If it doesn't work, try restarting the VM
