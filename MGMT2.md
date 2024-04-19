@@ -6,7 +6,7 @@ and configure:
 
 ```dhcp4: false```
 
-```addresses: 172.16.1.15/24```
+```addresses: 172.16.1.16/24```
 
 ```gateway4: 172.16.1.12```
 
