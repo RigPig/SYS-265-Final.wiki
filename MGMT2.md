@@ -139,4 +139,12 @@ This will start the webserver, open TCP ports 80 and 443, and restart the firewa
 
 Let's deploy it on util. Enter ```ansible-playbook -i inventory.txt roles/webserver.yml```
 
-It will run this playbook, only on ansible nodes listed as "web"
+It will run this playbook, only on ansible nodes listed as "web".
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/719ee5ae-e746-4016-b3ba-c4499444424a)
+
+Green is good
+
+See if you can reach the webserver through a web browser on any GUI VM by navigating to http://util-final
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9a71169e-72f6-47d4-be68-1294e982e648)
