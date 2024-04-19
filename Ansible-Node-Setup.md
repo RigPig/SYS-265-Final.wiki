@@ -38,7 +38,7 @@ Download the beta OpenSSH client using PowerShell
 
 ```Invoke-WebRequest -Uri "https://github.com/PowerShell/Win32-OpenSSH/releases/download/v9.5.0.0p1-Beta/OpenSSH-Win64.zip" -OutFile ".\Downloads\OpenSSH-Win64.zip"```
 
-Alternatively, download it using a web browser if you are on 
+Alternatively, download it using a web browser if you have GUI
 
 Once downloaded, take the following steps from https://www.saotn.org/install-openssh-in-windows-server/ to install it
 
