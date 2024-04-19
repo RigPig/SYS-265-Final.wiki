@@ -123,3 +123,20 @@ try the command ```ansible windows -i inventory.txt -m win_shell -a "whoami" -u 
 
 As we can see, ansible uses the administrator@final.local user on all Windows hosts.
 
+### Application deployment to Linux hosts
+
+We are going to get an Apache web server role from Ansible Galaxy and deploy it to util-final
+
+```ansible-galaxy role install ggiinnoo.webserver```
+
+Now let's write a playbook for it
+
+```nano roles/webserver.yml``` with these contents
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/b0267395-8ced-4111-9544-a8b23ca92ad3)
+
+This will start the webserver, open TCP ports 80 and 443, and restart the firewall.
+
+Let's deploy it on util. Enter ```ansible-playbook -i inventory.txt roles/webserver.yml```
+
+It will run this playbook, only on ansible nodes listed as "web"
