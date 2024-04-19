@@ -62,7 +62,7 @@ Once downloaded, take the following steps from https://www.saotn.org/install-ope
 
 Open Port 22: ```New-NetFirewallRule -Name sshd -DisplayName 'OpenSSH Server' -Enabled True -Direction Inbound -Protocol TCP -Action Allow -LocalPort 22```
 
-Run this command from adamtheautomater.com/openssh-windows/ to set powershell as the default OpenSSH shell
+Run this command from [adamtheautomater.com/openssh-windows/](https://adamtheautomator.com/openssh-windows/) to set powershell as the default OpenSSH shell
 
 ```New-ItemProperty -Path "HKLM:\SOFTWARE\OpenSSH" -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force```
 
