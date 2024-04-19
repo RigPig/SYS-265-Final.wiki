@@ -94,3 +94,32 @@ use the command ```ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@($hostname)```
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/76558fbb-ef98-42f6-ac0e-7497a1dfe277)
 
 test with ```ssh ($hostname)``` and ```sudo -i``` to test elevation to root
+
+## Using Ansible
+
+### Inventory File
+
+This is where you will categorize hosts for sending ansible commands. For this project, ```cd ansible```, ```mkdir roles```, ```nano inventory.txt``` and add the following lines
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/6d10e568-142c-4409-b776-6baf3b1fe8cb)
+
+we have categorized the hosts as [centos] and [windows] for issuing commands, a special [web] category for deployment of the webserver on util-final, and the [windows:vars] line is for specifying the use of powershell when accessing Windows hosts.
+
+### Running commands on Linux Hosts
+
+try the command ```ansible centos -a uptime -i inventory.txt```
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/274fd5c0-b868-48a2-b158-6eb0e32f9e0a)
+
+As we can see, we can use this to get the uptime, load, and number of users for all Centos hosts. Pretty useful!
+
+### Running commands on Windows Hosts
+
+The formatting is a little different for running commands on Windows. For this reason, do not try to run the same command on Windows and Linux hosts. The win_shell cmdlet lets run whatever PowerShell command is in the quotations.
+
+try the command ```ansible windows -i inventory.txt -m win_shell -a "whoami" -u Administrator@final.local --Ask-pass```
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/be993f02-8e54-42c4-9b5c-2ac45595dd96)
+
+As we can see, ansible uses the administrator@final.local user on all Windows hosts.
+
