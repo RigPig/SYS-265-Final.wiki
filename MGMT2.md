@@ -89,6 +89,8 @@ Generate an ssh key pair (default location, no password)
 
 use the command ```ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@($hostname)```
 
-^ This step should be repeated with the hostname of every ansible node
+^ This step should be repeated with the hostname of every Linux ansible node. This will allow passwordless deployment on Linux hosts.
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/76558fbb-ef98-42f6-ac0e-7497a1dfe277)
+
+test with ```ssh ($hostname)``` and ```sudo -i``` to test elevation to root
