@@ -12,9 +12,11 @@ and configure:
 
 ```gateway4: 172.16.1.12```
 
+```
 nameservers:
 search: ['final.local']
 addresses: [10.0.5.2]
+```
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/67c43a55-0bca-477e-9688-e89e9576211b)
 
