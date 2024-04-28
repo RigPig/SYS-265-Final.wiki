@@ -95,3 +95,5 @@ run ```docker-compose --version``` to confirm installation
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/74cd68b8-7a2d-422d-803b-b0ea05aec6eb)
 
 # Docker Application Deployment: Bookstack
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/c80906ae-4673-421f-bd8a-428e47ba23af)
