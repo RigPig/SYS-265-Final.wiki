@@ -69,3 +69,27 @@ Finally, we can install docker: ```sudo apt install docker-ce```
 Make sure it is running with ```systemctl status docker```
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/a4274758-aa23-4405-81ab-981a7c62e803)
+
+### Create a sudoer user for docker
+
+```adduser dockeruser```
+
+```usermod -aG sudo dockeruser```
+
+Whitelisting dockeruser for docker:
+
+```usermod -aG docker dockeruser```
+
+```su dockeruser```
+
+### Installing docker-compose
+
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
+
+Now use this command to make it executable: ```sudo chmod +x /usr/local/bin/docker-compose```
+
+run ```docker-compose --version``` to confirm installation
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/74cd68b8-7a2d-422d-803b-b0ea05aec6eb)
