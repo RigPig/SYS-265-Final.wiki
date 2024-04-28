@@ -8,6 +8,8 @@ This will be done on all hosts except for W1, W2, and FW1
 
 ```usermod -aG wheel deployer```
 
+```passwd deployer```
+
 ### sudoers file
 
 ```nano /etc/sudoers.d/sys265```
