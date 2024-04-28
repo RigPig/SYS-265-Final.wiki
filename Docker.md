@@ -45,3 +45,27 @@ set ```preserve_hostname: true```
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/713812e7-2007-4b09-8135-572905902743)
 
 reboot for good measure
+
+## Installing and Configuring Docker
+
+Run ```sudo apt update``` to update existing packages.
+
+Install prerequisite packages: ````sudo apt install apt-transport-https ca-certificates curl software-properties-common```
+
+Add GPG for Docker repository, run: ```curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg```
+
+Add Docker repository to APY sources:
+
+```
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+```
+
+Run ```sudo apt update``` again
+
+Designate installation from Docker repository: ```apt-cache policy docker-ce```
+
+Finally, we can install docker: ```sudo apt install docker-ce```
+
+Make sure it is running with ```systemctl status docker```
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/a4274758-aa23-4405-81ab-981a7c62e803)
