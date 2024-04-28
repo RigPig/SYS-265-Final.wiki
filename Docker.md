@@ -93,3 +93,5 @@ Now use this command to make it executable: ```sudo chmod +x /usr/local/bin/dock
 run ```docker-compose --version``` to confirm installation
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/74cd68b8-7a2d-422d-803b-b0ea05aec6eb)
+
+# Docker Application Deployment: Bookstack
