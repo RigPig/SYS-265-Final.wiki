@@ -1,6 +1,6 @@
 This will be done on all hosts except for W1, W2, and FW1
 
-# Centos 7
+# CentOS 7
 
 ## Create deployer user
 
