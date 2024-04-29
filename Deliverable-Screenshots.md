@@ -10,6 +10,10 @@ DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be re
 
 MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems
 
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/1e2a7443-6ecd-4e3d-87e3-df3a24abf26c)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9ec94bb3-4cd5-4f64-b137-8f004d06e9ea)
+
 ### 4. Util and Ansible Deploy
 
 Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util using an Ansible playbook.
