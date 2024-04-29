@@ -50,6 +50,8 @@ Create a Domain group policy that moves W1 and W2 user profiles and home directo
 
 Use Ansible to install an apt-package.
 
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/d9d8eee1-af65-4d85-ba8c-3cc9a7529dd5)
+
 ### 12. yum
 
 Use Ansible to install a yum package.
