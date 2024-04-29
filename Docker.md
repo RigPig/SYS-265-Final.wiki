@@ -151,4 +151,28 @@ services:
 
 save + quit
 
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/1b111c45-7365-40ce-8f31-c29e8043f94a)
+
+Now run the playbook with ```sudo docker-compose up -d```
+
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/c80906ae-4673-421f-bd8a-428e47ba23af)
+
+It should be running now!
+
+## Using BookStack
+
+On any Windows GUI machine, use a web browser to navigate to ```http://docker-final:6875```
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/abad7c62-9346-4ced-bf13-bfc5f7c51013)
+
+If you can reach a page like this, it was installed correctly.
+
+default email: ```admin@admin.com```
+
+default Password: ```password```
+
+### Troubleshooting:
+
+If you modify compose.yml, you should run ```docker-compose down && docker-compose rm``` before running it again, to fully kill off the old instance.
+
+If the Log In page's CSS won't load, the issue probably has to do with the APP_URL line of your compose file.
