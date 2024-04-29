@@ -60,12 +60,15 @@ Use Ansible to install a yum package.
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f427559c-f202-4598-b7de-1b21f51d43cc)
 
-![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/b17b1c74-fa58-41cb-9c6e-3520e5247d8b)
-
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/8d19d601-6aab-479e-bfdb-c8db4c29a796)
 
 ### 13. Linux Local
 
 Use Ansible to add a new Linux local user can be an SSH user or one with a password.
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/8441252f-0271-48db-8b0b-b0c02742e02e)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9d0075ac-1680-4671-88b0-5fe13c8b6798)
 
 ### 14. Domain User
 
