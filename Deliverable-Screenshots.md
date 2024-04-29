@@ -14,6 +14,12 @@ MGMT2 will be an Ansible controller system that can control your entire domain, 
 
 Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util using an Ansible playbook.
 
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/92a6803f-532c-455d-bc97-48c47979e55e)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/42defcd7-36e7-4138-b410-f8574fb2c693)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f6dc7bd0-bc2e-43ac-bc45-7dfae98c7197)
+
 ### 5. AD Infrastructure
 
 MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all windows systems to the domain and at least one of your Linux systems.
@@ -25,6 +31,10 @@ Create an AD security group called linux-admins. Members of this group should be
 ### 7. Docker Wiki
 
 Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/887dcb83-f764-40e9-94e6-d71861793685)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/a919c032-486d-4b6b-9534-4f25d91ecf9d)
 
 ### 8. GPO Wallpaper
 
