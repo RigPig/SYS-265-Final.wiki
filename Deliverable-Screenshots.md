@@ -56,6 +56,13 @@ Use Ansible to install an apt-package.
 
 Use Ansible to install a yum package.
 
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/ebcf2d47-8443-40df-a76e-29cae01741d9)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f427559c-f202-4598-b7de-1b21f51d43cc)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/b17b1c74-fa58-41cb-9c6e-3520e5247d8b)
+
+
 ### 13. Linux Local
 
 Use Ansible to add a new Linux local user can be an SSH user or one with a password.
