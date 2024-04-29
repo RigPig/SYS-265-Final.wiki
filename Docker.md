@@ -96,7 +96,8 @@ run ```docker-compose --version``` to confirm installation
 
 # Docker Application Deployment: Bookstack
 
-We will be using Docker to deploy BookStack, a free, open-source wiki server.
+We will be using Docker to deploy BookStack, a free, open-source wiki server. It will function as a Wiki accessible via web browser on W1, W2, and MGMT1.
+On docker-final...
 
 ```cd /home/dockeruser```
 
