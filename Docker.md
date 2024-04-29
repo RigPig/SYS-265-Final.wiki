@@ -1,6 +1,6 @@
 # Docker-Final Setup
 
-## network config
+## Network Config
 
 ```sudo nano /etc/netplan/00-installer-config.yaml```
 
@@ -170,6 +170,26 @@ If you can reach a page like this, it was installed correctly.
 default email: ```admin@admin.com```
 
 default Password: ```password```
+
+You should definitely go to Settings->Users->Admin to change the admin password to something secure
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/1ad86052-e7f6-444f-b751-5cf708fccb20)
+
+### Creating a Book
+
+In BookStack, a Book is like a Folder
+
+Go to Books->Create New Book
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/28bcf1fa-affe-4df6-9b07-3017268b31b4)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/4fca4e71-2811-4476-927e-f52641b23702)
+
+On the book, you can create a new Page. A Page is equivalent to a Wiki Page. You can also create a Chapter, which is like a subfolder within a book.
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/985cf839-7339-4669-8442-f835d3325a4e)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/d9d29bb6-f1ed-498b-abf3-960f80c1cb09)
+
 
 ### Troubleshooting:
 
