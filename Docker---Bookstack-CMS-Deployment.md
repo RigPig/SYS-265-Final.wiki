@@ -197,3 +197,8 @@ On the book, you can create a new Page. A Page is equivalent to a Wiki Page. You
 If you modify compose.yml, you should run ```docker-compose down && docker-compose rm``` before running it again, to fully kill off the old instance.
 
 If the Log In page's CSS won't load, the issue probably has to do with the APP_URL line of your compose file.
+
+### Credits
+
+Compose File based on linuxserver.io's https://github.com/linuxserver/docker-bookstack
+Special thanks to Techdox's Setup Tutorial on Youtube https://www.youtube.com/watch?v=VQj5kg7orAM
