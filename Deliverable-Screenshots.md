@@ -28,6 +28,10 @@ Util will be a system that you can provision with a new application via MGMT2 an
 
 MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all windows systems to the domain and at least one of your Linux systems.
 
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/23ca3da5-0a60-477b-8627-7382da9f377f)
+
+![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f216cab8-caec-4572-ba5a-b3109944c4fa)
+
 ### 6. Group Sudo
 
 Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
