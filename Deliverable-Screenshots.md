@@ -2,6 +2,11 @@
 
 Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.
 
+![321383635-49a7668b-99a4-4010-9b61-60c5f0ffd5e0](https://github.com/RigPig/SYS-265-Final/assets/157998298/2f545732-a83d-4505-a59d-38a3fe95942f)
+
+![321383872-104dbc8f-45cc-48fe-a0c2-406a949feb01](https://github.com/RigPig/SYS-265-Final/assets/157998298/ed741d75-542c-47f2-93e1-ae5b9cd54f17)
+
+
 ### 2. DHCP
 
 DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1.
