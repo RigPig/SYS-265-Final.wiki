@@ -50,9 +50,9 @@ Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1
 
 https://github.com/RigPig/SYS-265-Final/assets/90580134/9136cb42-be92-4128-b90d-b5da272571d5
 
-
-
 ### 9. Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
+
+https://github.com/RigPig/SYS-265-Final/assets/90580134/cd4bf270-c23f-43b5-ba16-46b402eae2b1
 
 ### 10. Profiles and Shares on DFS
 
