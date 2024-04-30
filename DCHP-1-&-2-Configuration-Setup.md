@@ -7,8 +7,8 @@
 * ![image](https://github.com/RigPig/SYS-265-Final/assets/114109448/2b1fab51-4e0f-4621-a035-27d8b1249570)
 
 ## DHCP1 Redundancy (primary)
-1. sudo yum install dhcp
-2. sudo systemctl enable dhcp
+1. `sudo yum install dhcp`
+2. `sudo systemctl enable dhcp`
 3. We need to edit the config file to use "failover peer" and to define our primary and secondary machines
 4. Go to and edit **/etc/dhcp/dhcpd.conf**
 ```
@@ -42,8 +42,8 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
 **_MAKE SURE TO USE_** `Systemctl restart dhcpd` **_after all is said and done_**
 
 ## DHCP2 Redundancy (secondary)
-1. sudo yum install dhcp
-2. sudo systemctl enable dhcp
+1. `sudo yum install dhcp`
+2. `sudo systemctl enable dhcp`
 3. We need to edit the config file to use "failover peer" and to define our primary and secondary machines (NOTE this will now be our secondary machine)
 4. Go to and edit **/etc/dhcp/dhcpd.conf**
 ```
