@@ -7,12 +7,12 @@ Num.2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should al
 Num.3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [3](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#3-ansible-interactive)
 Num.4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | [4](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#4-util-and-ansible-deploy)
 Num.6 | Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub requirements). | [6](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#5-ad-infrastructure)
-Num.7 | Install docker and a wiki/application of your choice on docker. | blank
-Num.8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | blank
-Num.9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | blank
+Num.7 | Install docker and a wiki/application of your choice on docker. | [7](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#7-docker-wiki)
+Num.8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [8](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#9-create-a-domain-group-policy-that-allows-w1--w2-to-remote-desktop-between-one-another)
+Num.9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [9](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#8-gpo-wallpaper)
 Num.10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | blank
-Num.11 | Use Ansible to install an apt-package. | blank
-Num.12 | Use Ansible to install a yum package. | blank
-Num.13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | blank
-Num.14 | Use Ansible to add a new Windows domain user. | blank
+Num.11 | Use Ansible to install an apt-package. | [11](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#11-apt)
+Num.12 | Use Ansible to install a yum package. | [12](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#12-yum)
+Num.13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [13](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#13-linux-local)
+Num.14 | Use Ansible to add a new Windows domain user. | [14](https://github.com/RigPig/SYS-265-Final/wiki/Deliverable-Screenshots#14-domain-user)
 
