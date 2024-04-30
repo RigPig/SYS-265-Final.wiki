@@ -1,4 +1,4 @@
-w1 and w2 are Windows 11 workstations on the network
+w1 and w2 are our workstations
 
 ## Provisional Network Settings
 
