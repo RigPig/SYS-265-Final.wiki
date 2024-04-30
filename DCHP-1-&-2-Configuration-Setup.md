@@ -39,7 +39,7 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
         }
 }
 ```
-**_MAKE SURE TO USE `Systemctl restart dhcpd after all is said and done`_**
+**_MAKE SURE TO USE_** `Systemctl restart dhcpd after all is said and done`
 
 ## DHCP2 Redundancy (secondary)
 1. sudo yum install dhcp
