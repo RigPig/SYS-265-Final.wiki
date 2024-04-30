@@ -48,7 +48,8 @@ Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
 
 Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.
 
-Uploading WallpaperDemo (1).mov…
+
+https://github.com/RigPig/SYS-265-Final/assets/90580134/698ca788-fe96-4900-8ce0-b3b8e2100ab7
 
 ### 9. Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
 
