@@ -66,6 +66,8 @@ https://github.com/RigPig/SYS-265-Final/assets/90580134/cd4bf270-c23f-43b5-ba16-
 
 Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.
 
+https://github.com/RigPig/SYS-265-Final/assets/90580134/3d47b6fd-9b87-42ff-9014-b0dede652905
+
 ### 11. apt
 
 Use Ansible to install an apt-package.
