@@ -76,6 +76,9 @@ Use Ansible to install an apt-package.
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/d9d8eee1-af65-4d85-ba8c-3cc9a7529dd5)
 
+https://github.com/RigPig/SYS-265-Final/assets/90580134/3593fc35-609b-46cb-bd6d-a51e6b1da27b
+
+
 ### 12. yum
 
 Use Ansible to install a yum package.
@@ -86,6 +89,11 @@ Use Ansible to install a yum package.
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/8d19d601-6aab-479e-bfdb-c8db4c29a796)
 
+
+https://github.com/RigPig/SYS-265-Final/assets/90580134/04e26d48-1868-4883-a79c-324e03025472
+
+
+
 ### 13. Linux Local
 
 Use Ansible to add a new Linux local user can be an SSH user or one with a password.
@@ -93,6 +101,10 @@ Use Ansible to add a new Linux local user can be an SSH user or one with a passw
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/8441252f-0271-48db-8b0b-b0c02742e02e)
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9d0075ac-1680-4671-88b0-5fe13c8b6798)
+
+https://github.com/RigPig/SYS-265-Final/assets/90580134/e828c203-1cfa-4e22-b366-1bd94872f9de
+
+
 
 ### 14. Domain User
 
@@ -103,3 +115,7 @@ Use Ansible to add a new Windows domain user.
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/d72c9fe9-77fa-4ca2-8144-43b10f8b3a06)
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/5099b6bc-c8b7-4dd6-8acb-b7d4c5295a44)
+
+
+https://github.com/RigPig/SYS-265-Final/assets/90580134/2ecd9fc8-a775-4657-9917-cf943b3ea235
+
