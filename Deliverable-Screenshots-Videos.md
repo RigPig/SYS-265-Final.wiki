@@ -6,6 +6,7 @@ Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 
 
 ![321383872-104dbc8f-45cc-48fe-a0c2-406a949feb01](https://github.com/RigPig/SYS-265-Final/assets/157998298/ed741d75-542c-47f2-93e1-ae5b9cd54f17)
 
+https://github.com/RigPig/SYS-265-Final/assets/90580134/6c3bd9e8-c77a-4688-a29a-aa809c534be4
 
 ### 2. DHCP
 
