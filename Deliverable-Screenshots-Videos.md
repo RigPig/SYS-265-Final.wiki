@@ -32,6 +32,9 @@ Util will be a system that you can provision with a new application via MGMT2 an
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/f6dc7bd0-bc2e-43ac-bc45-7dfae98c7197)
 
+
+https://github.com/RigPig/SYS-265-Final/assets/90580134/9bced2b7-403f-434d-bb2c-5df416c21255
+
 ### 5. AD Infrastructure
 
 MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all windows systems to the domain and at least one of your Linux systems.
