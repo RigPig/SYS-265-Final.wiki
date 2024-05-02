@@ -56,6 +56,8 @@ https://github.com/RigPig/SYS-265-Final/assets/90580134/b64dad97-c7c6-4569-9e3a-
 
 Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
 
+https://github.com/RigPig/SYS-265-Final/assets/157998298/fd496bf6-56eb-4efc-8887-7fc99f14f9a2
+
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/887dcb83-f764-40e9-94e6-d71861793685)
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/a919c032-486d-4b6b-9534-4f25d91ecf9d)
