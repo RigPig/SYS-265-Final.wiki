@@ -62,8 +62,6 @@ https://github.com/RigPig/SYS-265-Final/assets/157998298/fd496bf6-56eb-4efc-8887
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/a919c032-486d-4b6b-9534-4f25d91ecf9d)
 
-https://github.com/RigPig/SYS-265-Final/assets/90580134/f7044237-5188-4b04-ab79-8ef22474fdb5
-
 ### 8. GPO Wallpaper
 
 Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.
