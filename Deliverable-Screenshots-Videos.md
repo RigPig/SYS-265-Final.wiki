@@ -22,6 +22,8 @@ MGMT2 will be an Ansible controller system that can control your entire domain, 
 
 ![image](https://github.com/RigPig/SYS-265-Final/assets/157998298/9ec94bb3-4cd5-4f64-b137-8f004d06e9ea)
 
+https://github.com/RigPig/SYS-265-Final/assets/90580134/3ba7d32c-18d5-4a67-a3b5-9e38f88e9764
+
 ### 4. Util and Ansible Deploy
 
 Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util using an Ansible playbook.
