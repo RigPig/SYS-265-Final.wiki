@@ -50,7 +50,10 @@ MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Director
 
 Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).
 
-https://github.com/RigPig/SYS-265-Final/assets/90580134/b64dad97-c7c6-4569-9e3a-409be5785f6d
+
+https://github.com/RigPig/SYS-265-Final/assets/90580134/e0d1917d-a1c0-4839-9314-12b62a9a7f78
+
+
 
 ### 7. Docker Wiki
 
